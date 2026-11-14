@@ -8,7 +8,7 @@ Requires the latest stable **Godot 4.x**. If you would rather add Tarinoi to a p
 you already have, follow the [Godot plugin guide](https://tarinoi.app/docs/plugins/godot.html)
 instead.
 
-> **Status: early development.** Plugin version 0.2.0. The API is not stable yet.
+> **Status: early development.** Plugin version 0.3.0. The API is not stable yet.
 
 ## Running it
 
